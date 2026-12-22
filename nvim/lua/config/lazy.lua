@@ -14,10 +14,20 @@ if not (vim.uv or vim.loop).fs_stat(lazypath) then
 end
 vim.opt.rtp:prepend(lazypath)
 
+local function has(cmd)
+  return vim.fn.executable(cmd) == 1
+end
+
 require("lazy").setup({
   spec = {
     -- add LazyVim and import its plugins
     { "LazyVim/LazyVim", import = "lazyvim.plugins" },
+    -- Frontend extras: only where Node exists (Mason installs them via npm)
+    { import = "lazyvim.plugins.extras.lang.typescript", cond = has("node") },
+    { import = "lazyvim.plugins.extras.lang.angular", cond = has("node") },
+    { import = "lazyvim.plugins.extras.lang.json", cond = has("node") },
+    { import = "lazyvim.plugins.extras.linting.eslint", cond = has("node") },
+    { import = "lazyvim.plugins.extras.formatting.prettier", cond = has("node") },
     -- import/override with your plugins
     { import = "plugins" },
   },
