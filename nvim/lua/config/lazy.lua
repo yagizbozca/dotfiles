@@ -28,6 +28,8 @@ require("lazy").setup({
     { import = "lazyvim.plugins.extras.lang.json", cond = has("node") },
     { import = "lazyvim.plugins.extras.linting.eslint", cond = has("node") },
     { import = "lazyvim.plugins.extras.formatting.prettier", cond = has("node") },
+    -- Backend extras: only where Java exists
+    { import = "lazyvim.plugins.extras.lang.java", cond = has("java") },
     -- import/override with your plugins
     { import = "plugins" },
   },

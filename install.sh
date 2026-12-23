@@ -8,7 +8,7 @@ mkdir -p "$LOCAL/bin" "$HOME/.config"
 
 if sudo -n true 2>/dev/null; then
   sudo apt-get update -q
-  sudo apt-get install -y -q ripgrep fd-find build-essential unzip
+  sudo apt-get install -y -q ripgrep fd-find build-essential unzip python3
   ln -sf "$(command -v fdfind)" "$LOCAL/bin/fd"
 else
   echo "Warning: no sudo command" >&2
