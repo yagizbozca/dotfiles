@@ -29,5 +29,9 @@ ln -sf "$LOCAL/nvim/bin/nvim" "$LOCAL/bin/nvim"
 ln -sfn "$DOTFILES/nvim" "$HOME/.config/nvim"
 ln -sf  "$DOTFILES/vim/.vimrc" "$HOME/.vimrc"
 
+mkdir -p "$HOME/.claude"
+ln -sf "$DOTFILES/claude/CLAUDE.md" "$HOME/.claude/CLAUDE.md"
+ln -sf "$DOTFILES/claude/settings.json" "$HOME/.claude/settings.json"
+
 grep -q 'HOME/.local/bin' "$HOME/.bashrc" 2>/dev/null || \
   echo 'export PATH="$HOME/.local/bin:$PATH"' >> "$HOME/.bashrc"

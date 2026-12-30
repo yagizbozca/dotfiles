@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(git push:*)",
+      "Read(**/.npmrc)",
+      "Read(**/gradle.properties)"
+    ]
+  }
+}
