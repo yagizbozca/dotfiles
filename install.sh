@@ -27,7 +27,7 @@ fi
 ln -sf "$LOCAL/nvim/bin/nvim" "$LOCAL/bin/nvim"
 
 ln -sfn "$DOTFILES/nvim" "$HOME/.config/nvim"
-ln -sf  "$DOTFILES/vim/.vimrc" "$HOME/.vimrc"
+ln -sf  "$DOTFILES/vimrc" "$HOME/.vimrc"
 
 mkdir -p "$HOME/.claude"
 ln -sf "$DOTFILES/claude/CLAUDE.md" "$HOME/.claude/CLAUDE.md"
